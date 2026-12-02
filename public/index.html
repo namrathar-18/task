@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Task Manager</h1>
+    <p class="subtitle">Add a task, tick it off, delete it when done.</p>
+
+    <div class="add-row">
+      <input id="taskInput" type="text" placeholder="What needs to be done?" maxlength="100" autocomplete="off" />
+      <button id="addBtn">Add task</button>
+    </div>
+    <p id="error" class="error" role="alert"></p>
+
+    <ul id="taskList"></ul>
+    <p id="empty" class="empty">No tasks yet. Add your first one above.</p>
+    <p id="count" class="count"></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
